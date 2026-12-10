@@ -1,0 +1,17 @@
+// AIM: Write a C program using do...while loop construct to reverse the digits of the number.
+#include <stdio.h>
+
+int main() {
+    int num, rev = 0, rem = 0;
+    printf("Enter a number: ");
+    scanf("%d", &num);
+
+    do {
+        rem = num % 10;
+        rev = rev * 10 + rem;
+        num = num / 10;
+    } while (num > 0);
+
+    printf("Reverse number = %d\n", rev);
+    return 0;
+}
