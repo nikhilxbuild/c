@@ -1,0 +1,14 @@
+// AIM: Write a program to convert days into months and days.
+#include <stdio.h>
+
+int main() {
+    int days, month, extra_days;
+    printf("Enter total number of days: ");
+    scanf("%d", &days);
+
+    month = days / 30;
+    extra_days = days % 30;
+
+    printf("Total number of months = %d\nTotal number of extra days = %d\n", month, extra_days);
+    return 0;
+}
