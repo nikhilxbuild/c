@@ -1,3 +1,4 @@
+// AIM: Write a program to print HELLO FRIENDS!
 #include <stdio.h>
 
 int main() {
