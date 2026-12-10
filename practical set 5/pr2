@@ -1,0 +1,39 @@
+// AIM: Define a structure called cricket that will describe Player name, Team name, and Batting average.
+#include <stdio.h>
+
+struct cricket {
+    char team_name[20];
+    char cricketer_name[20];
+    float bat_avg;
+};
+
+int main() {
+    int n, i;
+    printf("How Many Player's Details You Want To Enter: ");
+    scanf("%d", &n);
+
+    struct cricket player[n];
+
+    for (i = 0; i < n; i++) {
+        printf("\n----------------------------------\n");
+        printf("Enter Information For Player %d\n", i + 1);
+        printf("----------------------------------\n");
+        printf("Enter The Name of Player: ");
+        scanf("%19s", player[i].cricketer_name);
+        printf("Enter The Name of Team: ");
+        scanf("%19s", player[i].team_name);
+        printf("Enter Player's Batting Average: ");
+        scanf("%f", &player[i].bat_avg);
+    }
+
+    printf("\n-------------------------------------------------------\n");
+    printf("Player's information is:\n");
+    printf("-------------------------------------------------------\n");
+    printf("%-20s %-15s %-15s\n", "Player Name", "Team Name", "Batting Average");
+    printf("-------------------------------------------------------\n");
+    for (i = 0; i < n; i++) {
+        printf("%-20s %-15s %-15.2f\n", player[i].cricketer_name, player[i].team_name, player[i].bat_avg);
+    }
+    printf("-------------------------------------------------------\n");
+    return 0;
+}
