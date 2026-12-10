@@ -1,0 +1,32 @@
+// AIM: Define a structure type personal that would contain person name, date of joining and salary.
+#include <stdio.h>
+#include <string.h>
+
+struct personal {
+    int no;
+    char name[50];
+    char doj[20];
+    int salary;
+};
+
+int main() {
+    struct personal person;
+
+    printf("Enter Name: ");
+    fgets(person.name, sizeof(person.name), stdin);
+    person.name[strcspn(person.name, "\n")] = '\0';
+
+    printf("Enter Date of Joining (dd/mm/yy): ");
+    fgets(person.doj, sizeof(person.doj), stdin);
+    person.doj[strcspn(person.doj, "\n")] = '\0';
+
+    printf("Enter Salary in INR: ");
+    scanf("%d", &person.salary);
+
+    printf("\n----------------------------------\n");
+    printf("Person's information is:\n");
+    printf("----------------------------------\n");
+    printf("Name: %s\nDOJ: %s\nSalary: %d\n", person.name, person.doj, person.salary);
+    printf("----------------------------------\n");
+    return 0;
+}
