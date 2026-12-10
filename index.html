@@ -75,7 +75,8 @@
   .topbar{height:72px;flex:0 0 72px;background:var(--bg);border-bottom:1px solid var(--border);display:flex;align-items:center;gap:14px;padding:0 14px;position:relative;z-index:60}
   .brand{display:flex;align-items:center;gap:9px;flex:0 0 auto;text-decoration:none}
   .brand-mark{width:52px;height:52px;border-radius:10px;background:var(--lang-blue);color:#fff;display:grid;place-items:center;flex:0 0 auto;font-size:32px;font-weight:800;line-height:1}
-  .brand-logo{width:52px;height:52px;border-radius:10px;object-fit:contain;display:block;flex:0 0 auto;background:transparent}
+  .brand-logo{height:46px;width:auto;max-width:100%;display:block;flex:0 1 auto;background:transparent}
+  @media(max-width:480px){.brand-logo{height:36px}}
   .brand-name{font-size:21px;font-weight:700;letter-spacing:-.02em;color:var(--lang-blue);white-space:nowrap}
   .brand-name b{color:var(--text);font-weight:700}
   @media(max-width:560px){.brand-name{display:none}}
@@ -263,7 +264,7 @@
   <!-- ================= TOP BAR ================= -->
   <header class="topbar">
     <a class="brand" href="#" id="brandHome" title="C Compiler — C Programs">
-      <img class="brand-logo" src="assets/logo.png" alt="C Programs logo" width="52" height="52" />
+      <img class="brand-logo" src="assets/logo.png" alt="C Programs logo" width="800" height="123" />
     </a>
 
     <div class="top-center">
