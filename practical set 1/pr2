@@ -1,0 +1,17 @@
+// AIM: Write a program that reads two numbers from keyboard and gives their addition, subtraction, multiplication, division and modulo.
+#include <stdio.h>
+
+int main() {
+    int a, b, add, sub, mul, div, mod;
+    printf("Enter two numbers: ");
+    scanf("%d %d", &a, &b);
+
+    add = a + b;
+    sub = a - b;
+    mul = a * b;
+    div = a / b;
+    mod = a % b;
+
+    printf("Addition = %d\nSubtraction = %d\nMultiplication = %d\nDivision = %d\nModulus = %d\n", add, sub, mul, div, mod);
+    return 0;
+}
