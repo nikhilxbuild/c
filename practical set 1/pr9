@@ -1,0 +1,17 @@
+// AIM: Read the price of item in decimal form e.g. 12.50 and separate Rs and Paise from the given value.
+#include <stdio.h>
+
+int main() {
+    float price;
+    int total_paise, rs, paise;
+    printf("Enter price of an item: ");
+    scanf("%f", &price);
+
+    total_paise = (int)(price * 100 + 0.5);
+    rs = total_paise / 100;
+    paise = total_paise % 100;
+
+    printf("Rupees: %d\n", rs);
+    printf("Paise: %d\n", paise);
+    return 0;
+}
